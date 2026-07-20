@@ -1,0 +1,8 @@
+[package]
+name = "iocraft-osc8-hyperlink-stripped"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+iocraft = "=0.8.4"
