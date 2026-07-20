@@ -57,4 +57,4 @@ and emit the OSC 8 open/close around runs sharing a link in `write_row_impl`.
 
 ## Related issue
 
-<filled in after filing>
+https://github.com/ccbrown/iocraft/issues/215
